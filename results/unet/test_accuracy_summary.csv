@@ -1,0 +1,4 @@
+model,run,feature_set,scenario,overall_accuracy,kappa,mcc,macro_f1,dam_f1,dam_iou,dam_precision,dam_recall,nondam_producers,nondam_users,dam_producers,dam_users
+U-Net,NB_1.06_FS02,FS_02,S1 only,0.9983,0.6502,0.6544,0.8251,0.6511,0.4827,0.7336,0.5852,0.9994,0.9989,0.5852,0.7336
+U-Net,NB_1.07_FS04,FS_04,S2 only,0.9989,0.8049,0.8055,0.9024,0.8055,0.6743,0.775,0.8384,0.9993,0.9996,0.8384,0.775
+U-Net,NB_1.08_FS05,FS_05,Fused (S1 + S2),0.999,0.8053,0.8056,0.9027,0.8059,0.6748,0.8253,0.7873,0.9995,0.9994,0.7873,0.8253
