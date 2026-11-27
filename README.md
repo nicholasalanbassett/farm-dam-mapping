@@ -86,7 +86,7 @@ The imagery, reference data, TFRecords and trained models are not included becau
 
 ## Credits
 
-The U-Net training and spatial prediction notebooks (02 and 03) are based on code written by **Dr Jaco Kemp**, adapted here for the farm-dam data. The accuracy assessment notebook (04) is adapted from his example. The machine-learning workflow (01) and the analysis are my own.
+The U-Net training and spatial prediction notebooks (02 and 03) are based on code written by **Dr Jaco Kemp**, adapted here for the farm-dam data. The accuracy assessment notebook (04) is adapted from his example. The machine-learning workflow (01) and the analysis are my own, developed with AI assistance (Claude, Anthropic), as declared in the article.
 
 ## Contact
 
